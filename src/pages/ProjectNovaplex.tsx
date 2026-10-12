@@ -8,14 +8,13 @@ const screenshots = [
   { src: '/screenshots/novaplex-3.png', caption: 'Movie browsing grid with hover actions' },
   { src: '/screenshots/novaplex-4.png', caption: 'Movie detail modal with info & watch CTA' },
 ]
-const stack = ['React', 'TypeScript', 'Tailwind CSS', 'Appwrite', 'TMDB API']
+const stack = ['React', 'TypeScript', 'Tailwind CSS', 'Django', 'PostgreSQL', 'Redis', 'Celery', 'Docker', 'TMDB API']
 const highlights = [
-  'Hero carousel with auto-sliding featured movies pulled from a live API',
-  'Auth flow — sign in and create account via Appwrite',
-  'Browse movies by category: Popular, Top Rated, Now Playing, Upcoming',
-  'Hover-to-reveal watch & details actions on movie cards',
-  'Movie detail modal with rating, runtime, genre, and synopsis',
-  'Fully responsive across mobile, tablet, and desktop',
+  'Built a full-stack movie streaming platform with React front end and Django REST API backend',
+  'Integrated TMDB API for live movie data — hero carousel, category browsing, movie detail modals',
+  'PostgreSQL as the primary database with Redis for caching and Celery for async background tasks',
+  'Containerised the full stack with Docker for consistent local and production environments',
+  'Implemented full authentication flow and fully responsive layouts across all breakpoints',
 ]
 
 export default function ProjectNovaplex() {

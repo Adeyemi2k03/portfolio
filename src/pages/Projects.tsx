@@ -3,8 +3,14 @@ import { ArrowUpRight } from 'lucide-react'
 import { Link } from 'react-router-dom'
 
 const projects = [
-  { title: 'NovaPlex', description: 'A Netflix-style movie streaming interface with live API data, auth via Appwrite, and browsing by category, rating, and release.', tags: ['React', 'TypeScript', 'Tailwind', 'Appwrite', 'TMDB API'], status: 'active', visitUrl: 'https://novaplex.vercel.app/', detailUrl: '/projects/novaplex', cover: '/screenshots/novaplex-1.png' },
-  { title: 'CodeXplain', description: 'An AI-powered tool that explains any code snippet in plain English — with an overview, step-by-step breakdown, and key concepts. Supports 14+ languages.', tags: ['React', 'TypeScript', 'Tailwind', 'Groq API', 'AI'], status: 'active', visitUrl: 'https://codexplain-coral.vercel.app/', detailUrl: '/projects/codexplain', cover: '/screenshots/codexplain-1.png' },
+  {
+    title: 'NovaPlex', description: 'A full-stack movie streaming platform with a React front end, Django REST API backend, PostgreSQL database, Redis caching, Celery for async tasks, and Docker for containerisation.',
+    tags: ['React', 'TypeScript', 'Tailwind', 'Django', 'PostgreSQL', 'Redis', 'Celery', 'Docker', 'TMDB API'], status: 'active', visitUrl: 'https://novaplex.vercel.app/', detailUrl: '/projects/novaplex', cover: '/screenshots/novaplex-1.png'
+  },
+  {
+    title: 'CodeXplain', description: 'A full-stack AI-powered code explainer with a React front end, Django backend, Groq API integration, Redis, Celery, Docker, and PostgreSQL.',
+    tags: ['React', 'TypeScript', 'Tailwind', 'Django', 'Groq API', 'Redis', 'Celery', 'Docker', 'PostgreSQL'], status: 'active', visitUrl: 'https://codexplain-coral.vercel.app/', detailUrl: '/projects/codexplain', cover: '/screenshots/codexplain-1.png'
+  },
 ]
 const allTags = Array.from(new Set(projects.flatMap(p => p.tags)))
 

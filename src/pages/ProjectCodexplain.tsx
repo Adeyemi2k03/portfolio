@@ -10,14 +10,13 @@ const screenshots = [
   { src: '/screenshots/codexplain-5.png', caption: 'AI output — overview and step-by-step breakdown' },
   { src: '/screenshots/codexplain-6.png', caption: 'AI output — key concepts section' },
 ]
-const stack = ['React', 'TypeScript', 'Tailwind CSS', 'Groq API', 'llama-3.3-70b']
+const stack = ['React', 'TypeScript', 'Tailwind CSS', 'Django', 'Groq API', 'Redis', 'Celery', 'Docker', 'PostgreSQL']
 const highlights = [
-  'Paste any code snippet and get a structured AI explanation in seconds',
-  '14+ programming languages supported — JS, TS, Python, Go, Rust, and more',
-  'Structured output with Overview, Step-by-Step Breakdown, and Key Concepts',
-  'Light and dark mode toggle built in',
-  'Powered by Groq API (llama-3.3-70b) for fast, accurate explanations',
-  'No data stored — open source and privacy-friendly',
+  'Built a full-stack AI code explainer with React front end and Django REST API backend',
+  'Integrated Groq API (llama-3.3-70b) supporting 14+ languages for structured AI explanations',
+  'PostgreSQL for data persistence, Redis for caching, Celery for async task processing',
+  'Containerised the full stack with Docker for clean, reproducible deployments',
+  'Implemented light/dark mode toggle and a clean minimal UI focused on readability',
 ]
 
 export default function ProjectCodexplain() {

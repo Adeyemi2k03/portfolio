@@ -13,10 +13,12 @@ export default function Home() {
           <h1 className="text-5xl sm:text-6xl md:text-7xl font-bold leading-none mb-3" style={{ letterSpacing: '-0.03em', color: 'var(--text)' }}>
             Hey, I'm<br /><span style={{ color: 'var(--accent)' }}>Olowo Adeyemi</span>
           </h1>
-          <h2 className="text-lg sm:text-xl md:text-2xl font-medium" style={{ color: 'var(--muted)', letterSpacing: '-0.01em' }}>Front-End Engineer · AI-Assisted Builder</h2>
+          <h2 className="text-lg sm:text-xl md:text-2xl font-medium" style={{ color: 'var(--muted)', letterSpacing: '-0.01em' }}>
+            Software Engineer · AI-Assisted Builder
+          </h2>
         </div>
         <p className="text-base md:text-lg max-w-xl leading-relaxed" style={{ color: 'var(--muted)' }}>
-          I build clean, functional interfaces and bring ideas to life on the front end — leaning on tools like Claude and Gemini to move faster and think through tricky problems. Still early in my journey, but every project teaches me something new, and I'm just getting started.
+          I build clean, scalable software — from responsive front-end interfaces to robust back-end systems. I use tools like Claude and Gemini as part of how I think and architect, not as a shortcut. Still early in my journey, but every project ships something real.
         </p>
         <div className="flex items-center gap-3 flex-wrap">
           <Link to="/projects" className="flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold transition-opacity hover:opacity-80" style={{ background: 'var(--accent)', color: 'var(--accent-text)' }}>
