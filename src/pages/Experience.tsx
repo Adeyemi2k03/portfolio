@@ -5,9 +5,9 @@ const workExperience = [
     period: 'Aug 2026 – Present',
     type: 'Full-time',
     bullets: [
-      'Integrated backend API endpoints into the front-end application, connecting live data to the UI',
-      'Refactored existing codebase into smaller, reusable components - improving readability, maintainability, and scalability',
-      'Collaborated with the backend team to ensure clean data flow between the API layer and the client',
+      'Improved UI data accuracy by integrating backend REST API endpoints into the front-end application, resulting in live, real-time data rendering across key user interfaces',
+      'Increased codebase maintainability by refactoring large, monolithic components into smaller, reusable modules, resulting in cleaner architecture and faster onboarding for the team',
+      'Ensured seamless data flow between the API layer and the client by collaborating closely with the backend team, resulting in fewer integration bugs and faster feature delivery',
     ],
   },
 ]
