@@ -14,11 +14,11 @@ export default function Home() {
             Hey, I'm<br /><span style={{ color: 'var(--accent)' }}>Olowo Adeyemi</span>
           </h1>
           <h2 className="text-lg sm:text-xl md:text-2xl font-medium" style={{ color: 'var(--muted)', letterSpacing: '-0.01em' }}>
-            Software Engineer · AI-Assisted Builder
+            Full-Stack Software Engineer
           </h2>
         </div>
         <p className="text-base md:text-lg max-w-xl leading-relaxed" style={{ color: 'var(--muted)' }}>
-          I build clean, scalable software — from responsive front-end interfaces to robust back-end systems. I use tools like Claude and Gemini as part of how I think and architect, not as a shortcut. Still early in my journey, but every project ships something real.
+          I design and build modern, scalable, and secure applications with React, Node.js, NestJS, TypeScript, PostgreSQL, and AWS. I own features end to end, from design through production, and care about code quality, accessible UI, and smooth user experiences.
         </p>
         <div className="flex items-center gap-3 flex-wrap">
           <Link to="/projects" className="flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold transition-opacity hover:opacity-80" style={{ background: 'var(--accent)', color: 'var(--accent-text)' }}>
